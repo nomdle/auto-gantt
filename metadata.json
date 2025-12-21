@@ -1,0 +1,5 @@
+{
+  "name": "AutoGantt Studio",
+  "description": "A React-based Gantt chart application with automated scheduling, AI agent integration, and holiday management.",
+  "requestFramePermissions": []
+}
